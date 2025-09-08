@@ -1,0 +1,42 @@
+📝 Problem Statement
+
+Title: Email Communication Dashboard
+
+Objective:
+To develop an interactive dashboard that monitors organizational email communication efficiency. The dashboard should analyze email traffic, open rates, response times, and engagement across teams and time periods to improve collaboration and productivity.
+
+Stakeholders:
+
+Corporate Communication Teams
+
+HR & Admin
+
+Team Managers
+
+Executives
+
+Key Questions:
+
+What is the total volume of emails sent and received over time?
+
+Which teams or individuals exchange the highest volume of emails?
+
+What are the open and response rates of emails?
+
+How quickly are emails being responded to?
+
+What trends exist in communication during peak days and hours?
+
+KPIs:
+
+Total Emails Sent & Received
+
+Average Open Rate %
+
+Average Response Time
+
+Engagement Rate %
+
+Top Communicating Teams/Users
+
+Hourly/Weekly Email Trend
